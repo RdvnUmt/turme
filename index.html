@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Yapay zekâ destekli biyomekanik teknik vuruş ve atış analizi — BİL/YAP 495 bitirme projesi."
+    />
+    <meta name="theme-color" content="#08130f" />
+    <meta property="og:title" content="TURME — Yapay Zekâ Destekli Biyomekanik Analiz" />
+    <meta
+      property="og:description"
+      content="Tek bir videodan hareket fazlarını, eklem açılarını ve gelişim fırsatlarını keşfedin."
+    />
+    <title>TURME — Biyomekanik Analiz</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">İçeriğe geç</a>
+    <div class="page-progress" aria-hidden="true"><span></span></div>
+
+    <header class="site-header" data-header>
+      <a class="brand" href="#anasayfa" aria-label="TURME ana sayfa">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32">
+            <path d="M8 25.5 15.8 5l2.7 9.2L24 17l-8.3 2.2L8 25.5Z" />
+            <circle cx="24.2" cy="7.7" r="3.2" />
+          </svg>
+        </span>
+        <span>TUR<span>ME</span></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menüyü aç</span>
+        <span></span><span></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Ana menü">
+        <a href="#proje">Proje</a>
+        <a href="#ekip">Ekip</a>
+        <a href="#raporlar">Raporlar</a>
+        <a class="nav-cta" href="#iletisim">İletişim <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section id="anasayfa" class="hero section-shell">
+        <div class="hero-copy" data-reveal>
+          <p class="eyebrow"><span></span> BİL / YAP 495 · 2026 Yaz Dönemi</p>
+          <p class="project-name">Yapay Zekâ Destekli Biyomekanik Teknik Vuruş ve Atış Analizi</p>
+          <h1>Hareketi gör.<br /><em>Tekniği geliştir.</em></h1>
+          <p class="hero-lead">
+            Tek bir videodan vuruş ve atış mekaniğini analiz eden, profesyonel referanslarla
+            karşılaştıran ve kişiselleştirilmiş koçluk önerileri sunan yapay zekâ sistemi.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#proje">
+              Projeyi keşfet
+              <svg viewBox="0 0 18 18" aria-hidden="true"><path d="m5 13 8-8m0 0H6m7 0v7" /></svg>
+            </a>
+            <a class="button button-ghost" href="#raporlar">Raporları incele</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" data-reveal data-delay="120">
+          <div class="visual-grid" aria-hidden="true"></div>
+          <div class="analysis-chip chip-live"><i></i> Analiz aktif</div>
+          <div class="analysis-chip chip-angle"><span>↗</span><b>94°</b> dirsek açısı</div>
+          <div class="analysis-chip chip-phase"><small>HAREKET FAZI</small><b>Late cocking</b></div>
+
+          <svg class="pose-figure" viewBox="0 0 540 610" role="img" aria-labelledby="pose-title pose-desc">
+            <title id="pose-title">Atış hareketi biyomekanik analizi</title>
+            <desc id="pose-desc">Bir sporcunun eklem noktalarını ve ölçülen açılarını gösteren stilize çizim.</desc>
+            <defs>
+              <linearGradient id="bodyGlow" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#ecff6a" />
+                <stop offset="1" stop-color="#79f3c9" />
+              </linearGradient>
+              <filter id="glow"><feGaussianBlur stdDeviation="7" result="blur" /><feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge></filter>
+            </defs>
+            <g class="ghost-pose" opacity=".13" transform="translate(-35 14) rotate(-5 270 300)">
+              <path d="M287 155 250 233 185 283M253 231l86 13 76-63M252 235l-15 125-79 100M238 359l89 45 52 117" />
+              <circle cx="288" cy="124" r="31" />
+            </g>
+            <g class="motion-arcs">
+              <path d="M135 302c-25-102 45-205 146-229" />
+              <path d="M376 107c68 31 111 102 103 178" />
+              <path d="M92 320c-6 46 6 85 35 117" />
+            </g>
+            <g class="body-lines">
+              <path d="M291 155 251 239 180 292" />
+              <path d="m253 237 88 15 82-74" />
+              <path d="m251 240-12 126-82 105" />
+              <path d="m239 366 94 47 53 115" />
+              <path class="torso" d="m291 155 50 97-102 114-48-100 60-27Z" />
+            </g>
+            <g class="angle-marks">
+              <path d="M321 249a42 42 0 0 1 17-34" />
+              <path d="M204 431a46 46 0 0 0-29-26" />
+            </g>
+            <g class="joints" filter="url(#glow)">
+              <circle cx="291" cy="155" r="8" /><circle cx="251" cy="239" r="8" />
+              <circle cx="180" cy="292" r="8" /><circle cx="341" cy="252" r="8" />
+              <circle cx="423" cy="178" r="8" /><circle cx="239" cy="366" r="8" />
+              <circle cx="157" cy="471" r="8" /><circle cx="333" cy="413" r="8" />
+              <circle cx="386" cy="528" r="8" />
+            </g>
+            <circle class="head" cx="290" cy="121" r="31" />
+            <g class="tracking-points" aria-hidden="true">
+              <circle cx="64" cy="235" r="2" /><circle cx="470" cy="351" r="2" />
+              <circle cx="115" cy="145" r="2" /><circle cx="430" cy="95" r="2" />
+            </g>
+          </svg>
+
+          <div class="visual-caption"><span>01</span> Kamera tabanlı poz tahmini</div>
+        </div>
+      </section>
+
+      <section id="proje" class="project section-shell section-space">
+        <div class="section-heading" data-reveal>
+          <div>
+            <p class="section-index">01 / PROJE</p>
+            <h2>Sorundan<br />sahaya.</h2>
+          </div>
+          <p>
+            Amatör sporcular için erişilebilir, ölçülebilir ve anlaşılır bir teknik gelişim deneyimi
+            tasarlıyoruz.
+          </p>
+        </div>
+
+        <div class="problem-grid">
+          <article class="problem-card card-dark" data-reveal>
+            <span class="card-number">01</span>
+            <div class="card-icon" aria-hidden="true">×</div>
+            <h3>Problem</h3>
+            <p>
+              Detaylı biyomekanik analizler pahalı çoklu kamera sistemlerine veya antrenörlerin öznel
+              değerlendirmelerine dayanıyor. Bu durum amatör oyuncular için ölçülebilir gelişimi zorlaştırıyor.
+            </p>
+            <div class="card-tag">Erişim açığı</div>
+          </article>
+
+          <article class="problem-card card-accent" data-reveal data-delay="100">
+            <span class="card-number">02</span>
+            <div class="card-icon" aria-hidden="true">✓</div>
+            <h3>Çözüm</h3>
+            <p>
+              TURME, tekil videodan hareket fazlarını ve eklem açılarını çıkarır; profesyonel verilerle
+              kıyaslar ve farkları uygulanabilir koçluk önerilerine dönüştürür.
+            </p>
+            <div class="card-tag">Erişilebilir analiz</div>
+          </article>
+
+        </div>
+
+        <div class="demo-panel" data-reveal>
+          <div class="demo-copy">
+            <p class="section-index">ÜRÜN GÖRÜNÜMÜ</p>
+            <h3>Hatanı yalnızca okuma,<br />kare kare gör.</h3>
+            <p>
+              Sonuç ekranı; kullanıcının iskelet çizimli videosunu seçtiği profesyonel referansla
+              faz bazında senkronize eder. Performans puanı, açısal sapmalar ve RAG destekli koçluk
+              raporu aynı deneyimde sunulur.
+            </p>
+            <span class="demo-status"><i></i> Demo videosu bağlantısı bekleniyor</span>
+          </div>
+          <div class="comparison-ui" aria-label="Senkronize karşılaştırma ekranı temsili">
+            <div class="comparison-top"><span>Senkronize Karşılaştırma</span><b>87 / 100</b></div>
+            <div class="video-pair">
+              <div class="video-frame user-frame">
+                <small>SENİN VİDEON</small>
+                <div class="mini-pose" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                <span>Dirsek −12°</span>
+              </div>
+              <div class="video-frame reference-frame">
+                <small>REFERANS</small>
+                <div class="mini-pose" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                <span>Hedef açı</span>
+              </div>
+            </div>
+            <div class="video-timeline"><i></i><b></b><span>Late cocking · 00:04</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="mimari" class="architecture section-shell section-space">
+        <div class="section-heading" data-reveal>
+          <div>
+            <p class="section-index">02 / SİSTEM MİMARİSİ</p>
+            <h2>Bir analiz<br />nasıl akar?</h2>
+          </div>
+          <p>Raporlardaki gereksinim, dinamik model ve sıfır bekletme politikasına göre güncellenen teknik akış.</p>
+        </div>
+
+        <div class="system-diagram" data-reveal>
+          <div class="diagram-legend" aria-label="Mimari açıklaması">
+            <span><i class="legend-client"></i>Kullanıcı katmanı</span>
+            <span><i class="legend-core"></i>Çekirdek sistem</span>
+            <span><i class="legend-external"></i>Harici servis</span>
+          </div>
+
+          <div class="diagram-row input-row">
+            <div class="layer-label"><span>01</span><p>İSTEMCİ</p></div>
+            <article class="diagram-card client-card">
+              <small>React · Mobil uyumlu</small>
+              <h3>Rıza, video ve referans seçimi</h3>
+              <p>Kullanıcı KVKK onayını verir, videosunu yükler ve profesyonel referansı seçer.</p>
+            </article>
+            <div class="flow-connector"><span>Doğrulanmış istek</span><i>↓</i></div>
+          </div>
+
+          <div class="diagram-row api-row">
+            <div class="layer-label"><span>02</span><p>ORKESTRASYON</p></div>
+            <article class="diagram-card core-card">
+              <small>FastAPI · Python</small>
+              <h3>Analiz oturumu ve asenkron iş kuyruğu</h3>
+              <p>Dosya biçimi doğrulanır, analiz oturumu açılır ve yoğun video işlemi arka plana aktarılır.</p>
+            </article>
+            <div class="storage-chip"><small>GEÇİCİ VİDEO</small><b>MinIO / S3</b><span>Analiz sonrası silinir</span></div>
+          </div>
+
+          <div class="diagram-row engine-row">
+            <div class="layer-label"><span>03</span><p>ANALİZ MOTORU</p></div>
+            <div class="pipeline">
+              <div><b>1</b><strong>İzolasyon</strong><span>YOLOv8</span></div><i>→</i>
+              <div><b>2</b><strong>Faz ayrımı</strong><span>Kinematik eşikler</span></div><i>→</i>
+              <div><b>3</b><strong>Poz & açı</strong><span>RTMPose / YOLO-Pose</span></div><i>→</i>
+              <div><b>4</b><strong>Hizalama</strong><span>DTW</span></div><i>→</i>
+              <div><b>5</b><strong>Sapma</strong><span>Delta hesabı</span></div>
+            </div>
+            <div class="quality-gate">
+              <span>◇</span><div><small>KALİTE KARARI</small><p>Yeterli geçerli kare yoksa analiz güvenli biçimde durur ve çekim önerisi gösterilir.</p></div>
+            </div>
+          </div>
+
+          <div class="diagram-row output-row">
+            <div class="layer-label"><span>04</span><p>ÇIKTI</p></div>
+            <article class="diagram-card report-card">
+              <small>RAG destekli LLM</small>
+              <h3>Performans puanı ve koçluk raporu</h3>
+              <p>Sayısal sapmalar güvenli hareket kurallarıyla filtrelenerek uygulanabilir geri bildirime dönüşür.</p>
+            </article>
+            <article class="diagram-card compare-card">
+              <small>React sonuç ekranı</small>
+              <h3>Senkronize karşılaştırma</h3>
+              <p>İskelet çizimli kullanıcı videosu ve referans, faz bazında yan yana oynatılır.</p>
+            </article>
+            <div class="storage-chip persistent"><small>KALICI VERİ</small><b>PostgreSQL / MongoDB</b><span>Yalnızca anonim koordinatlar</span></div>
+          </div>
+
+          <div class="privacy-rail">
+            <span>KVKK · GDPR</span>
+            <p>Sıfır bekletme: ham biyometrik video silinir; isimsizleştirilmiş sayısal hareket verisi korunur.</p>
+          </div>
+        </div>
+
+        <div class="metrics-grid">
+          <article data-reveal><strong>≤ 15°</strong><span>Eklem açısı için hedef MAE</span></article>
+          <article data-reveal data-delay="70"><strong>≤ 60 sn</strong><span>10 saniyelik video için hedef analiz süresi</span></article>
+          <article data-reveal data-delay="140"><strong>≥ %80</strong><span>Hareket fazı tespit isabeti</span></article>
+          <article data-reveal data-delay="210"><strong>≤ 10 sn</strong><span>Hedef LLM yanıt süresi</span></article>
+        </div>
+      </section>
+
+      <section class="wordmark-section section-shell" aria-label="TURME takım adı">
+        <div class="team-wordmark" data-wordmark data-reveal>
+          <div class="wordmark-letters">
+            <a href="#member-taha" data-member="TAHA DENİZBEK TAVLAN" aria-label="Taha Denizbek Tavlan'ın kartına git">T</a>
+            <a href="#member-utku" data-member="UTKU KARATEPE" aria-label="Utku Karatepe'nin kartına git">U</a>
+            <a href="#member-ridvan" data-member="RIDVAN UMUT ÜNAL" aria-label="Rıdvan Umut Ünal'ın kartına git">R</a>
+            <a href="#member-yusuf" data-member="YUSUF MİRZA ÇOBAN" aria-label="Yusuf Mirza Çoban'ın kartına git">M</a>
+            <a href="#member-emirhan" data-member="EMİRHAN GÜL" aria-label="Emirhan Gül'ün kartına git">E</a>
+          </div>
+          <p class="wordmark-name" aria-live="polite"></p>
+          <p class="wordmark-hint">Bir ekip üyesini görmek için harfin üzerine gelin veya dokunun.</p>
+        </div>
+      </section>
+
+      <section id="ekip" class="team section-shell section-space">
+        <div class="section-heading" data-reveal>
+          <div><p class="section-index">03 / EKİP</p><h2>Oyunun<br />arkasındaki ekip.</h2></div>
+          <p>TURME; Taha, Utku, Rıdvan, Mirza ve Emirhan'ın baş harflerinden oluşan beş kişilik proje ekibidir.</p>
+        </div>
+
+        <div class="team-grid">
+          <article id="member-ridvan" class="team-card" data-reveal>
+            <div class="member-avatar avatar-one"><span>RÜ</span><i></i></div>
+            <div class="member-number">01</div><h3>Rıdvan Umut Ünal</h3>
+            <p class="member-focus">Bilgisayarlı Görü · Frontend</p>
+            <p class="member-bio">Poz tahmini, video arayüzleri ve LLM entegrasyonu üzerinde çalışıyor.</p>
+            <span class="member-link">LinkedIn bağlantısı bekleniyor</span>
+          </article>
+          <article id="member-yusuf" class="team-card" data-reveal data-delay="60">
+            <div class="member-avatar avatar-two"><span>YÇ</span><i></i></div>
+            <div class="member-number">02</div><h3>Yusuf Mirza Çoban</h3>
+            <p class="member-focus">Veri · Backend</p>
+            <p class="member-bio">Referans veri seti, veritabanı şeması ve analiz API'leri üzerinde çalışıyor.</p>
+            <span class="member-link">LinkedIn bağlantısı bekleniyor</span>
+          </article>
+          <article id="member-emirhan" class="team-card" data-reveal data-delay="120">
+            <div class="member-avatar avatar-three"><span>EG</span><i></i></div>
+            <div class="member-number">03</div><h3>Emirhan Gül</h3>
+            <p class="member-focus">LLM · Sistem Entegrasyonu</p>
+            <p class="member-bio">Koçluk dili, prompt yapısı ve uçtan uca sistem optimizasyonu üzerinde çalışıyor.</p>
+            <span class="member-link">LinkedIn bağlantısı bekleniyor</span>
+          </article>
+          <article id="member-utku" class="team-card" data-reveal data-delay="180">
+            <div class="member-avatar avatar-four"><span>UK</span><i></i></div>
+            <div class="member-number">04</div><h3>Utku Karatepe</h3>
+            <p class="member-focus">Hareket Analizi · Modelleme</p>
+            <p class="member-bio">Faz segmentasyonu, DTW hizalaması ve doğruluk ölçümleri üzerinde çalışıyor.</p>
+            <span class="member-link">LinkedIn bağlantısı bekleniyor</span>
+          </article>
+          <article id="member-taha" class="team-card" data-reveal data-delay="240">
+            <div class="member-avatar avatar-five"><span>TD</span><i></i></div>
+            <div class="member-number">05</div><h3>Taha Denizbek Tavlan</h3>
+            <p class="member-focus">Frontend · Algoritmalar</p>
+            <p class="member-bio">Senkronize karşılaştırma arayüzü, DTW ve metrik doğrulama üzerinde çalışıyor.</p>
+            <span class="member-link">LinkedIn bağlantısı bekleniyor</span>
+          </article>
+        </div>
+        <p class="team-note">TOBB Ekonomi ve Teknoloji Üniversitesi · Bilgisayar / Yapay Zekâ Mühendisliği</p>
+      </section>
+
+      <section id="raporlar" class="reports section-space">
+        <div class="section-shell">
+          <div class="section-heading light" data-reveal>
+            <div><p class="section-index">04 / RAPORLAR</p><h2>Açık ve<br />erişilebilir.</h2></div>
+            <p>Dört güncel rapor PDF olarak yayında. Rubric için DOCX sürümlerinin de eklenmesi gerekiyor.</p>
+          </div>
+
+          <div class="report-list">
+            <article class="report-row available" data-reveal>
+              <span class="report-index">01</span>
+              <div class="report-title"><small>21 HAZİRAN 2026</small><h3>Project Proposal</h3><p>Proje Önerisi</p></div>
+              <div class="report-formats"><span>PDF</span><span class="disabled">DOCX</span></div>
+              <a class="report-download" href="reports/bil495-project-proposal.pdf" download aria-label="Project Proposal PDF dosyasını indir">
+                <span>İndir</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13m0 0 5-5m-5 5-5-5M4 20h16" /></svg>
+              </a>
+            </article>
+            <article class="report-row available" data-reveal>
+              <span class="report-index">02</span>
+              <div class="report-title"><small>28 HAZİRAN 2026</small><h3>Project Specifications Report</h3><p>Proje Spesifikasyon Raporu</p></div>
+              <div class="report-formats"><span>PDF</span><span class="disabled">DOCX</span></div>
+              <a class="report-download" href="reports/bil495-project-specifications.pdf" download aria-label="Project Specifications Report PDF dosyasını indir"><span>İndir</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13m0 0 5-5m-5 5-5-5M4 20h16" /></svg></a>
+            </article>
+            <article class="report-row available" data-reveal>
+              <span class="report-index">03</span>
+              <div class="report-title"><small>12 TEMMUZ 2026</small><h3>Analysis Report</h3><p>Analiz Raporu</p></div>
+              <div class="report-formats"><span>PDF</span><span class="disabled">DOCX</span></div>
+              <a class="report-download" href="reports/bil495-analysis-report.pdf" download aria-label="Analysis Report PDF dosyasını indir"><span>İndir</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13m0 0 5-5m-5 5-5-5M4 20h16" /></svg></a>
+            </article>
+            <article class="report-row available" data-reveal>
+              <span class="report-index">04</span>
+              <div class="report-title"><small>31 TEMMUZ 2026</small><h3>PKE Plan</h3><p>Proje Kısıt ve Etkiler Dokümanı</p></div>
+              <div class="report-formats"><span>PDF</span><span class="disabled">DOCX</span></div>
+              <a class="report-download" href="reports/bil495-pke-plan.pdf" download aria-label="PKE Plan PDF dosyasını indir"><span>İndir</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13m0 0 5-5m-5 5-5-5M4 20h16" /></svg></a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="iletisim" class="contact section-shell section-space">
+        <div class="contact-panel" data-reveal>
+          <div>
+            <p class="section-index">05 / DANIŞMAN & İLETİŞİM</p>
+            <h2>Hareketi birlikte<br /><em>yeniden düşünelim.</em></h2>
+          </div>
+          <div class="contact-details">
+            <div><small>KURUM</small><p>TOBB Ekonomi ve Teknoloji Üniversitesi</p></div>
+            <div><small>DÖNEM</small><p>2026 Yaz Dönemi</p></div>
+            <div><small>BÖLÜM</small><p>Bilgisayar / Yapay Zekâ Mühendisliği</p></div>
+            <div><small>DANIŞMAN</small><p>Bulunmuyor</p></div>
+            <div class="pending-detail"><small>TAKIM E-POSTASI</small><p>E-posta paylaşılmadı</p></div>
+            <div class="pending-detail"><small>GITHUB</small><p>Bağlantı eklenecek</p></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-shell">
+      <a class="brand footer-brand" href="#anasayfa"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M8 25.5 15.8 5l2.7 9.2L24 17l-8.3 2.2L8 25.5Z"/><circle cx="24.2" cy="7.7" r="3.2"/></svg></span><span>TUR<span>ME</span></span></a>
+      <p>BİL / YAP 495 Bitirme Projesi</p>
+      <p>© <span data-year>2026</span> TURME</p>
+    </footer>
+  </body>
+</html>
