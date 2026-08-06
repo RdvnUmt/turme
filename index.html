@@ -5,15 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Yapay zekâ destekli biyomekanik teknik vuruş ve atış analizi — BİL/YAP 495 bitirme projesi."
+      content="TURME, tek bir akıllı telefon videosundan beyzbol atış ve vuruş mekaniğini analiz eden yapay zekâ destekli bir biyomekanik analiz sistemidir."
     />
     <meta name="theme-color" content="#08130f" />
-    <meta property="og:title" content="TURME — Yapay Zekâ Destekli Biyomekanik Analiz" />
+    <meta property="og:title" content="TURME — Beyzbol Atış ve Vuruş Analizi" />
     <meta
       property="og:description"
-      content="Tek bir videodan hareket fazlarını, eklem açılarını ve gelişim fırsatlarını keşfedin."
+      content="Beyzbol atış ve vuruş mekaniğini profesyonel referanslarla karşılaştıran yapay zekâ destekli biyomekanik analiz."
     />
-    <title>TURME — Biyomekanik Analiz</title>
+    <title>TURME — Beyzbol Biyomekanik Analizi</title>
+    <link rel="icon" href="assets/turme-logo.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="styles.css" />
     <script src="script.js" defer></script>
   </head>
@@ -24,12 +25,9 @@
     <header class="site-header" data-header>
       <a class="brand" href="#anasayfa" aria-label="TURME ana sayfa">
         <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 32 32">
-            <path d="M8 25.5 15.8 5l2.7 9.2L24 17l-8.3 2.2L8 25.5Z" />
-            <circle cx="24.2" cy="7.7" r="3.2" />
-          </svg>
+          <img src="assets/turme-logo.svg" alt="" />
         </span>
-        <span>TUR<span>ME</span></span>
+        <span>TURME</span>
       </a>
 
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
@@ -47,13 +45,22 @@
 
     <main id="main-content">
       <section id="anasayfa" class="hero section-shell">
+        <div class="team-wordmark hero-wordmark" data-wordmark data-reveal aria-label="TURME takım adı">
+          <div class="wordmark-letters">
+            <a href="#member-taha" data-member="TAHA DENİZBEK TAVLAN" aria-label="Taha Denizbek Tavlan'ın kartına git">T</a>
+            <a href="#member-utku" data-member="UTKU KARATEPE" aria-label="Utku Karatepe'nin kartına git">U</a>
+            <a href="#member-ridvan" data-member="RIDVAN UMUT ÜNAL" aria-label="Rıdvan Umut Ünal'ın kartına git">R</a>
+            <a href="#member-yusuf" data-member="YUSUF MİRZA ÇOBAN" aria-label="Yusuf Mirza Çoban'ın kartına git">M</a>
+            <a href="#member-emirhan" data-member="EMİRHAN GÜL" aria-label="Emirhan Gül'ün kartına git">E</a>
+          </div>
+          <p class="wordmark-name" aria-live="polite"></p>
+        </div>
+
         <div class="hero-copy" data-reveal>
-          <p class="eyebrow"><span></span> BİL / YAP 495 · 2026 Yaz Dönemi</p>
-          <p class="project-name">Yapay Zekâ Destekli Biyomekanik Teknik Vuruş ve Atış Analizi</p>
-          <h1>Hareketi gör.<br /><em>Tekniği geliştir.</em></h1>
+          <h1 class="project-name">Beyzbol Atış ve Vuruş Tekniğinin Yapay Zekâ Destekli Biyomekanik Analizi</h1>
           <p class="hero-lead">
-            Tek bir videodan vuruş ve atış mekaniğini analiz eden, profesyonel referanslarla
-            karşılaştıran ve kişiselleştirilmiş koçluk önerileri sunan yapay zekâ sistemi.
+            TURME, tek bir akıllı telefon videosundan beyzbol atış ve vuruş mekaniğini analiz eder,
+            hareketi profesyonel bir referansla puanlar ve sonuçları anlaşılır koçluk geri bildirimine dönüştürür.
           </p>
           <div class="hero-actions">
             <a class="button button-primary" href="#proje">
@@ -68,7 +75,7 @@
           <div class="visual-grid" aria-hidden="true"></div>
           <div class="analysis-chip chip-live"><i></i> Analiz aktif</div>
           <div class="analysis-chip chip-angle"><span>↗</span><b>94°</b> dirsek açısı</div>
-          <div class="analysis-chip chip-phase"><small>HAREKET FAZI</small><b>Late cocking</b></div>
+          <div class="analysis-chip chip-phase"><small>HAREKET FAZI</small><b>Geç kurma</b></div>
 
           <svg class="pose-figure" viewBox="0 0 540 610" role="img" aria-labelledby="pose-title pose-desc">
             <title id="pose-title">Atış hareketi biyomekanik analizi</title>
@@ -119,13 +126,10 @@
       </section>
 
       <section id="proje" class="project section-shell section-space">
-        <div class="section-heading" data-reveal>
-          <div>
-            <p class="section-index">01 / PROJE</p>
-            <h2>Sorundan<br />sahaya.</h2>
-          </div>
+        <div class="section-heading section-heading-compact" data-reveal>
+          <p class="section-index">01 / PROJE</p>
           <p>
-            Amatör sporcular için erişilebilir, ölçülebilir ve anlaşılır bir teknik gelişim deneyimi
+            Amatör beyzbol sporcuları için erişilebilir, ölçülebilir ve anlaşılır bir teknik gelişim deneyimi
             tasarlıyoruz.
           </p>
         </div>
@@ -158,19 +162,19 @@
         <div class="demo-panel" data-reveal>
           <div class="demo-copy">
             <p class="section-index">ÜRÜN GÖRÜNÜMÜ</p>
-            <h3>Hatanı yalnızca okuma,<br />kare kare gör.</h3>
+            <h3>Hareketini yalnızca okuma,<br />kare kare gör.</h3>
             <p>
-              Sonuç ekranı; kullanıcının iskelet çizimli videosunu seçtiği profesyonel referansla
+              Sonuç ekranı; kullanıcının anonim iskelet animasyonunu seçtiği profesyonel referansla
               faz bazında senkronize eder. Performans puanı, açısal sapmalar ve RAG destekli koçluk
               raporu aynı deneyimde sunulur.
             </p>
-            <span class="demo-status"><i></i> Demo videosu bağlantısı bekleniyor</span>
+            <span class="demo-status"><i></i> Tanıtım arayüzü</span>
           </div>
           <div class="comparison-ui" aria-label="Senkronize karşılaştırma ekranı temsili">
             <div class="comparison-top"><span>Senkronize Karşılaştırma</span><b>87 / 100</b></div>
             <div class="video-pair">
               <div class="video-frame user-frame">
-                <small>SENİN VİDEON</small>
+                <small>SENİN İSKELETİN</small>
                 <div class="mini-pose" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
                 <span>Dirsek −12°</span>
               </div>
@@ -180,18 +184,15 @@
                 <span>Hedef açı</span>
               </div>
             </div>
-            <div class="video-timeline"><i></i><b></b><span>Late cocking · 00:04</span></div>
+            <div class="video-timeline"><i></i><b></b><span>Geç kurma · 00:04</span></div>
           </div>
         </div>
       </section>
 
       <section id="mimari" class="architecture section-shell section-space">
-        <div class="section-heading" data-reveal>
-          <div>
-            <p class="section-index">02 / SİSTEM MİMARİSİ</p>
-            <h2>Bir analiz<br />nasıl akar?</h2>
-          </div>
-          <p>Raporlardaki gereksinim, dinamik model ve sıfır bekletme politikasına göre güncellenen teknik akış.</p>
+        <div class="section-heading section-heading-compact" data-reveal>
+          <p class="section-index">02 / SİSTEM MİMARİSİ</p>
+          <p>Katmanlı modüler monolit, bağımsız GPU işleyicisi ve sıfır bekletme politikasına göre tasarlanan teknik akış.</p>
         </div>
 
         <div class="system-diagram" data-reveal>
@@ -214,7 +215,7 @@
           <div class="diagram-row api-row">
             <div class="layer-label"><span>02</span><p>ORKESTRASYON</p></div>
             <article class="diagram-card core-card">
-              <small>FastAPI · Python</small>
+              <small>FastAPI · Celery</small>
               <h3>Analiz oturumu ve asenkron iş kuyruğu</h3>
               <p>Dosya biçimi doğrulanır, analiz oturumu açılır ve yoğun video işlemi arka plana aktarılır.</p>
             </article>
@@ -225,8 +226,8 @@
             <div class="layer-label"><span>03</span><p>ANALİZ MOTORU</p></div>
             <div class="pipeline">
               <div><b>1</b><strong>İzolasyon</strong><span>YOLOv8</span></div><i>→</i>
-              <div><b>2</b><strong>Faz ayrımı</strong><span>Kinematik eşikler</span></div><i>→</i>
-              <div><b>3</b><strong>Poz & açı</strong><span>RTMPose / YOLO-Pose</span></div><i>→</i>
+              <div><b>2</b><strong>Faz ayrımı</strong><span>Biyomekanik segmentasyon</span></div><i>→</i>
+              <div><b>3</b><strong>Poz & açı</strong><span>RTMPose</span></div><i>→</i>
               <div><b>4</b><strong>Hizalama</strong><span>DTW</span></div><i>→</i>
               <div><b>5</b><strong>Sapma</strong><span>Delta hesabı</span></div>
             </div>
@@ -238,16 +239,16 @@
           <div class="diagram-row output-row">
             <div class="layer-label"><span>04</span><p>ÇIKTI</p></div>
             <article class="diagram-card report-card">
-              <small>RAG destekli LLM</small>
+              <small>RAG destekli LLM · Kural tabanlı yedek</small>
               <h3>Performans puanı ve koçluk raporu</h3>
-              <p>Sayısal sapmalar güvenli hareket kurallarıyla filtrelenerek uygulanabilir geri bildirime dönüşür.</p>
+              <p>Sayısal sapmalar geri bildirime dönüşür; LLM erişilemezse devre kesici yedek motoru çalıştırır.</p>
             </article>
             <article class="diagram-card compare-card">
               <small>React sonuç ekranı</small>
               <h3>Senkronize karşılaştırma</h3>
-              <p>İskelet çizimli kullanıcı videosu ve referans, faz bazında yan yana oynatılır.</p>
+              <p>Anonim iskelet animasyonu ve profesyonel referans, faz bazında yan yana oynatılır.</p>
             </article>
-            <div class="storage-chip persistent"><small>KALICI VERİ</small><b>PostgreSQL / MongoDB</b><span>Yalnızca anonim koordinatlar</span></div>
+            <div class="storage-chip persistent"><small>KALICI VERİ</small><b>PostgreSQL + pgvector / MongoDB</b><span>Hesap, referans ve anonim analiz verisi</span></div>
           </div>
 
           <div class="privacy-rail">
@@ -264,99 +265,84 @@
         </div>
       </section>
 
-      <section class="wordmark-section section-shell" aria-label="TURME takım adı">
-        <div class="team-wordmark" data-wordmark data-reveal>
-          <div class="wordmark-letters">
-            <a href="#member-taha" data-member="TAHA DENİZBEK TAVLAN" aria-label="Taha Denizbek Tavlan'ın kartına git">T</a>
-            <a href="#member-utku" data-member="UTKU KARATEPE" aria-label="Utku Karatepe'nin kartına git">U</a>
-            <a href="#member-ridvan" data-member="RIDVAN UMUT ÜNAL" aria-label="Rıdvan Umut Ünal'ın kartına git">R</a>
-            <a href="#member-yusuf" data-member="YUSUF MİRZA ÇOBAN" aria-label="Yusuf Mirza Çoban'ın kartına git">M</a>
-            <a href="#member-emirhan" data-member="EMİRHAN GÜL" aria-label="Emirhan Gül'ün kartına git">E</a>
-          </div>
-          <p class="wordmark-name" aria-live="polite"></p>
-          <p class="wordmark-hint">Bir ekip üyesini görmek için harfin üzerine gelin veya dokunun.</p>
-        </div>
-      </section>
-
       <section id="ekip" class="team section-shell section-space">
-        <div class="section-heading" data-reveal>
-          <div><p class="section-index">03 / EKİP</p><h2>Oyunun<br />arkasındaki ekip.</h2></div>
-          <p>TURME; Taha, Utku, Rıdvan, Mirza ve Emirhan'ın baş harflerinden oluşan beş kişilik proje ekibidir.</p>
-        </div>
+        <p class="section-index section-label" data-reveal>03 / EKİP</p>
 
         <div class="team-grid">
           <article id="member-ridvan" class="team-card" data-reveal>
             <div class="member-avatar avatar-one"><span>RÜ</span><i></i></div>
             <div class="member-number">01</div><h3>Rıdvan Umut Ünal</h3>
-            <p class="member-focus">Bilgisayarlı Görü · Frontend</p>
-            <p class="member-bio">Poz tahmini, video arayüzleri ve LLM entegrasyonu üzerinde çalışıyor.</p>
-            <span class="member-link">LinkedIn bağlantısı bekleniyor</span>
+            <p class="member-focus">Bilgisayarlı Görü · Ön Yüz</p>
+            <p class="member-bio">TOBB ETÜ Bilgisayar Mühendisliği 4. sınıf öğrencisi; projede poz tahmini, video arayüzleri ve LLM entegrasyonu üzerinde çalışıyor.</p>
+            <a class="member-link" href="https://www.linkedin.com/in/r%C4%B1dvan-umut-%C3%BCnal-66a98a264/" target="_blank" rel="noopener noreferrer">LinkedIn profili ↗</a>
           </article>
           <article id="member-yusuf" class="team-card" data-reveal data-delay="60">
             <div class="member-avatar avatar-two"><span>YÇ</span><i></i></div>
             <div class="member-number">02</div><h3>Yusuf Mirza Çoban</h3>
-            <p class="member-focus">Veri · Backend</p>
-            <p class="member-bio">Referans veri seti, veritabanı şeması ve analiz API'leri üzerinde çalışıyor.</p>
-            <span class="member-link">LinkedIn bağlantısı bekleniyor</span>
+            <p class="member-focus">Veri · Arka Uç</p>
+            <p class="member-bio">TOBB ETÜ Bilgisayar Mühendisliği 4. sınıf öğrencisi; projede referans veri seti, veritabanı şeması ve analiz API'leri üzerinde çalışıyor.</p>
+            <a class="member-link" href="https://www.linkedin.com/in/yusufmirzacoban/" target="_blank" rel="noopener noreferrer">LinkedIn profili ↗</a>
           </article>
           <article id="member-emirhan" class="team-card" data-reveal data-delay="120">
             <div class="member-avatar avatar-three"><span>EG</span><i></i></div>
             <div class="member-number">03</div><h3>Emirhan Gül</h3>
             <p class="member-focus">LLM · Sistem Entegrasyonu</p>
-            <p class="member-bio">Koçluk dili, prompt yapısı ve uçtan uca sistem optimizasyonu üzerinde çalışıyor.</p>
-            <span class="member-link">LinkedIn bağlantısı bekleniyor</span>
+            <p class="member-bio">TOBB ETÜ Bilgisayar Mühendisliği 4. sınıf öğrencisi; projede koçluk dili, istem yapısı ve uçtan uca sistem optimizasyonu üzerinde çalışıyor.</p>
+            <a class="member-link" href="https://www.linkedin.com/in/emirhan-g%C3%BCl-1779b12b8/" target="_blank" rel="noopener noreferrer">LinkedIn profili ↗</a>
           </article>
           <article id="member-utku" class="team-card" data-reveal data-delay="180">
             <div class="member-avatar avatar-four"><span>UK</span><i></i></div>
             <div class="member-number">04</div><h3>Utku Karatepe</h3>
             <p class="member-focus">Hareket Analizi · Modelleme</p>
-            <p class="member-bio">Faz segmentasyonu, DTW hizalaması ve doğruluk ölçümleri üzerinde çalışıyor.</p>
-            <span class="member-link">LinkedIn bağlantısı bekleniyor</span>
+            <p class="member-bio">TOBB ETÜ Bilgisayar Mühendisliği 4. sınıf öğrencisi; projede faz segmentasyonu, DTW hizalaması ve doğruluk ölçümleri üzerinde çalışıyor.</p>
+            <a class="member-link" href="https://www.linkedin.com/in/utku-karatepe-4a7013264/" target="_blank" rel="noopener noreferrer">LinkedIn profili ↗</a>
           </article>
           <article id="member-taha" class="team-card" data-reveal data-delay="240">
-            <div class="member-avatar avatar-five"><span>TD</span><i></i></div>
+            <div class="member-avatar avatar-five"><span>TT</span><i></i></div>
             <div class="member-number">05</div><h3>Taha Denizbek Tavlan</h3>
-            <p class="member-focus">Frontend · Algoritmalar</p>
-            <p class="member-bio">Senkronize karşılaştırma arayüzü, DTW ve metrik doğrulama üzerinde çalışıyor.</p>
-            <span class="member-link">LinkedIn bağlantısı bekleniyor</span>
+            <p class="member-focus">Ön Yüz · Algoritmalar</p>
+            <p class="member-bio">TOBB ETÜ Bilgisayar Mühendisliği 4. sınıf öğrencisi; projede senkronize karşılaştırma arayüzü, DTW ve metrik doğrulama üzerinde çalışıyor.</p>
+            <a class="member-link" href="https://www.linkedin.com/in/tahatavlan/" target="_blank" rel="noopener noreferrer">LinkedIn profili ↗</a>
           </article>
         </div>
-        <p class="team-note">TOBB Ekonomi ve Teknoloji Üniversitesi · Bilgisayar / Yapay Zekâ Mühendisliği</p>
       </section>
 
       <section id="raporlar" class="reports section-space">
         <div class="section-shell">
-          <div class="section-heading light" data-reveal>
-            <div><p class="section-index">04 / RAPORLAR</p><h2>Açık ve<br />erişilebilir.</h2></div>
-            <p>Dört güncel rapor PDF olarak yayında. Rubric için DOCX sürümlerinin de eklenmesi gerekiyor.</p>
-          </div>
+          <p class="section-index section-label" data-reveal>04 / RAPORLAR</p>
 
           <div class="report-list">
             <article class="report-row available" data-reveal>
               <span class="report-index">01</span>
               <div class="report-title"><small>21 HAZİRAN 2026</small><h3>Project Proposal</h3><p>Proje Önerisi</p></div>
-              <div class="report-formats"><span>PDF</span><span class="disabled">DOCX</span></div>
-              <a class="report-download" href="reports/bil495-project-proposal.pdf" download aria-label="Project Proposal PDF dosyasını indir">
-                <span>İndir</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13m0 0 5-5m-5 5-5-5M4 20h16" /></svg>
+              <div class="report-formats"><a href="https://drive.google.com/file/d/1_olTngo_g7xKoIZbPpaYBY2Q-X3j-duC/view?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="Project Proposal PDF dosyasını görüntüle">PDF</a><a href="https://docs.google.com/document/d/1t_1w2FG8g1GVo36-39V797tuj16zRJue/edit?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="Project Proposal DOCX dosyasını Google Docs'ta görüntüle">DOCX</a></div>
+              <a class="report-download" href="https://drive.google.com/uc?export=download&amp;id=1_olTngo_g7xKoIZbPpaYBY2Q-X3j-duC" aria-label="Project Proposal PDF dosyasını indir">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13m0 0 5-5m-5 5-5-5M4 20h16" /></svg>
               </a>
             </article>
             <article class="report-row available" data-reveal>
               <span class="report-index">02</span>
               <div class="report-title"><small>28 HAZİRAN 2026</small><h3>Project Specifications Report</h3><p>Proje Spesifikasyon Raporu</p></div>
-              <div class="report-formats"><span>PDF</span><span class="disabled">DOCX</span></div>
-              <a class="report-download" href="reports/bil495-project-specifications.pdf" download aria-label="Project Specifications Report PDF dosyasını indir"><span>İndir</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13m0 0 5-5m-5 5-5-5M4 20h16" /></svg></a>
+              <div class="report-formats"><a href="https://drive.google.com/file/d/1GIWw4Qd0anHggyU6RClqPSphyptQ23fb/view?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="Project Specifications Report PDF dosyasını görüntüle">PDF</a><a href="https://docs.google.com/document/d/1lrBlj0ncrRGtOyJtL4jFrenpCZIJmI-U/edit?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="Project Specifications Report DOCX dosyasını Google Docs'ta görüntüle">DOCX</a></div>
+              <a class="report-download" href="https://drive.google.com/uc?export=download&amp;id=1GIWw4Qd0anHggyU6RClqPSphyptQ23fb" aria-label="Project Specifications Report PDF dosyasını indir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13m0 0 5-5m-5 5-5-5M4 20h16" /></svg></a>
             </article>
             <article class="report-row available" data-reveal>
               <span class="report-index">03</span>
               <div class="report-title"><small>12 TEMMUZ 2026</small><h3>Analysis Report</h3><p>Analiz Raporu</p></div>
-              <div class="report-formats"><span>PDF</span><span class="disabled">DOCX</span></div>
-              <a class="report-download" href="reports/bil495-analysis-report.pdf" download aria-label="Analysis Report PDF dosyasını indir"><span>İndir</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13m0 0 5-5m-5 5-5-5M4 20h16" /></svg></a>
+              <div class="report-formats"><a href="https://drive.google.com/file/d/1J1EdmC4iksbMn8MdaEr4-zr3mzEO09vf/view?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="Analysis Report PDF dosyasını görüntüle">PDF</a><a href="https://docs.google.com/document/d/1ldM4PMGqNvioa69yLpNy12tQQFl-eAdH/edit?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="Analysis Report DOCX dosyasını Google Docs'ta görüntüle">DOCX</a></div>
+              <a class="report-download" href="https://drive.google.com/uc?export=download&amp;id=1J1EdmC4iksbMn8MdaEr4-zr3mzEO09vf" aria-label="Analysis Report PDF dosyasını indir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13m0 0 5-5m-5 5-5-5M4 20h16" /></svg></a>
             </article>
             <article class="report-row available" data-reveal>
               <span class="report-index">04</span>
               <div class="report-title"><small>31 TEMMUZ 2026</small><h3>PKE Plan</h3><p>Proje Kısıt ve Etkiler Dokümanı</p></div>
-              <div class="report-formats"><span>PDF</span><span class="disabled">DOCX</span></div>
-              <a class="report-download" href="reports/bil495-pke-plan.pdf" download aria-label="PKE Plan PDF dosyasını indir"><span>İndir</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13m0 0 5-5m-5 5-5-5M4 20h16" /></svg></a>
+              <div class="report-formats"><a href="https://drive.google.com/file/d/1jE-yp-mfHbRWY9x1EI7Xx0wciz_pXaC0/view?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="PKE Plan PDF dosyasını görüntüle">PDF</a><a href="https://docs.google.com/document/d/1COs5ohP5pVgELOm859wejEdic-851EQF/edit?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="PKE Plan DOCX dosyasını Google Docs'ta görüntüle">DOCX</a></div>
+              <a class="report-download" href="https://drive.google.com/uc?export=download&amp;id=1jE-yp-mfHbRWY9x1EI7Xx0wciz_pXaC0" aria-label="PKE Plan PDF dosyasını indir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13m0 0 5-5m-5 5-5-5M4 20h16" /></svg></a>
+            </article>
+            <article class="report-row available" data-reveal>
+              <span class="report-index">05</span>
+              <div class="report-title"><small>GÜNCEL</small><h3>High-Level Design Report</h3><p>Üst Seviye Tasarım Raporu</p></div>
+              <div class="report-formats"><a href="https://docs.google.com/document/d/1QOUwyez0bwfhouEnHcdNg1vkySSlYtCRt7_23cLj-d8/edit?tab=t.0" target="_blank" rel="noopener noreferrer" aria-label="High-Level Design Report DOCX dosyasını görüntüle">DOCX</a></div>
+              <a class="report-download" href="https://docs.google.com/document/d/1QOUwyez0bwfhouEnHcdNg1vkySSlYtCRt7_23cLj-d8/export?format=docx" aria-label="High-Level Design Report DOCX dosyasını indir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13m0 0 5-5m-5 5-5-5M4 20h16" /></svg></a>
             </article>
           </div>
         </div>
@@ -385,7 +371,7 @@
     </main>
 
     <footer class="site-footer section-shell">
-      <a class="brand footer-brand" href="#anasayfa"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M8 25.5 15.8 5l2.7 9.2L24 17l-8.3 2.2L8 25.5Z"/><circle cx="24.2" cy="7.7" r="3.2"/></svg></span><span>TUR<span>ME</span></span></a>
+      <a class="brand footer-brand" href="#anasayfa"><span class="brand-mark" aria-hidden="true"><img src="assets/turme-logo.svg" alt="" /></span><span>TURME</span></a>
       <p>BİL / YAP 495 Bitirme Projesi</p>
       <p>© <span data-year>2026</span> TURME</p>
     </footer>
