@@ -47,11 +47,11 @@
       <section id="anasayfa" class="hero section-shell">
         <div class="team-wordmark hero-wordmark" data-wordmark data-reveal aria-label="TURME takım adı">
           <div class="wordmark-letters">
-            <a href="#member-taha" data-member="TAHA DENİZBEK TAVLAN" aria-label="Taha Denizbek Tavlan'ın kartına git"><svg viewBox="0 0 130 130" aria-hidden="true"><text x="65" y="117">T</text></svg></a>
-            <a href="#member-utku" data-member="UTKU KARATEPE" aria-label="Utku Karatepe'nin kartına git"><svg viewBox="0 0 130 130" aria-hidden="true"><text x="65" y="117">U</text></svg></a>
-            <a href="#member-ridvan" data-member="RIDVAN UMUT ÜNAL" aria-label="Rıdvan Umut Ünal'ın kartına git"><svg viewBox="0 0 130 130" aria-hidden="true"><text x="65" y="117">R</text></svg></a>
-            <a href="#member-yusuf" data-member="YUSUF MİRZA ÇOBAN" aria-label="Yusuf Mirza Çoban'ın kartına git"><svg viewBox="0 0 130 130" aria-hidden="true"><text x="65" y="117">M</text></svg></a>
-            <a href="#member-emirhan" data-member="EMİRHAN GÜL" aria-label="Emirhan Gül'ün kartına git"><svg viewBox="0 0 130 130" aria-hidden="true"><text x="65" y="117">E</text></svg></a>
+            <a href="#member-taha" data-member="TAHA DENİZBEK TAVLAN" aria-label="Taha Denizbek Tavlan'ın kartına git"><svg viewBox="0 0 130 130" aria-hidden="true"><path class="letter-shape" d="M8 10h114v25H78v85H52V35H8Z" /></svg></a>
+            <a href="#member-utku" data-member="UTKU KARATEPE" aria-label="Utku Karatepe'nin kartına git"><svg viewBox="0 0 130 130" aria-hidden="true"><path class="letter-shape" d="M14 10h26v70c0 17 8 25 25 25s25-8 25-25V10h26v72c0 30-19 42-51 42S14 112 14 82Z" /></svg></a>
+            <a href="#member-ridvan" data-member="RIDVAN UMUT ÜNAL" aria-label="Rıdvan Umut Ünal'ın kartına git"><svg viewBox="0 0 130 130" aria-hidden="true"><path class="letter-shape" fill-rule="evenodd" d="M14 120V10h54c29 0 46 15 46 41 0 18-8 30-24 37l31 32H87L62 92H41v28Zm27-87v36h25c14 0 21-6 21-18S80 33 66 33Z" /></svg></a>
+            <a href="#member-yusuf" data-member="YUSUF MİRZA ÇOBAN" aria-label="Yusuf Mirza Çoban'ın kartına git"><svg viewBox="0 0 130 130" aria-hidden="true"><path class="letter-shape" d="M8 120V10h31l26 61 26-61h31v110H97V51L78 98H52L33 51v69Z" /></svg></a>
+            <a href="#member-emirhan" data-member="EMİRHAN GÜL" aria-label="Emirhan Gül'ün kartına git"><svg viewBox="0 0 130 130" aria-hidden="true"><path class="letter-shape" d="M14 120V10h107v24H41v19h66v23H41v20h80v24Z" /></svg></a>
           </div>
           <p class="wordmark-name" aria-live="polite"></p>
         </div>
@@ -75,11 +75,11 @@
           <div class="visual-grid" aria-hidden="true"></div>
           <div class="analysis-chip chip-live"><i></i> Analiz aktif</div>
           <div class="analysis-chip chip-angle"><span>↗</span><b>94°</b> dirsek açısı</div>
-          <div class="analysis-chip chip-phase"><small>HAREKET FAZI</small><b>Geç kurma</b></div>
+          <div class="analysis-chip chip-phase"><small>ATIŞ FAZI</small><b>Top bırakma</b></div>
 
           <svg class="pose-figure" viewBox="0 0 540 610" role="img" aria-labelledby="pose-title pose-desc">
             <title id="pose-title">Atış hareketi biyomekanik analizi</title>
-            <desc id="pose-desc">Bir sporcunun eklem noktalarını ve ölçülen açılarını gösteren stilize çizim.</desc>
+            <desc id="pose-desc">Top atan bir beyzbol oyuncusunun eklem noktalarını, dirsek açısını ve top yörüngesini gösteren animasyonlu çizim.</desc>
             <defs>
               <linearGradient id="bodyGlow" x1="0" y1="0" x2="1" y2="1">
                 <stop offset="0" stop-color="#ecff6a" />
@@ -87,41 +87,61 @@
               </linearGradient>
               <filter id="glow"><feGaussianBlur stdDeviation="7" result="blur" /><feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge></filter>
             </defs>
-            <g class="ghost-pose" opacity=".13" transform="translate(-35 14) rotate(-5 270 300)">
-              <path d="M287 155 250 233 185 283M253 231l86 13 76-63M252 235l-15 125-79 100M238 359l89 45 52 117" />
-              <circle cx="288" cy="124" r="31" />
+            <g class="baseball-field" aria-hidden="true">
+              <path class="mound" d="M118 546c80-34 268-34 350 0" />
+              <path class="rubber" d="M339 526h62" />
+              <path class="plate" d="m74 280 18-10 18 10-7 20H81Z" />
             </g>
             <g class="motion-arcs">
-              <path d="M135 302c-25-102 45-205 146-229" />
-              <path d="M376 107c68 31 111 102 103 178" />
-              <path d="M92 320c-6 46 6 85 35 117" />
+              <path class="pitch-path" d="M456 118C350 124 220 180 95 279" />
+              <path d="M394 95c-65-38-137-10-169 46" />
+              <path d="M205 330c-20 49-7 98 39 127" />
             </g>
-            <g class="body-lines">
-              <path d="M291 155 251 239 180 292" />
-              <path d="m253 237 88 15 82-74" />
-              <path d="m251 240-12 126-82 105" />
-              <path d="m239 366 94 47 53 115" />
-              <path class="torso" d="m291 155 50 97-102 114-48-100 60-27Z" />
+            <g class="pitcher-pose">
+              <g class="body-lines">
+                <path d="M312 166 274 240 207 264" />
+                <path d="M314 166 380 160 447 117" />
+                <path d="M276 238 286 354 220 391 157 356" />
+                <path d="M286 354 361 404 409 523" />
+                <path class="torso" d="m312 166 48 137-74 51-52-117 40 3Z" />
+              </g>
+              <g class="uniform-lines" aria-hidden="true">
+                <path d="m247 229 101 65M286 354l74-51" />
+                <path d="M300 207c18 8 32 7 47-2" />
+              </g>
+              <g class="player-head">
+                <circle cx="313" cy="127" r="31" />
+                <path class="cap" d="M286 119c6-31 49-35 59-5-21-8-40-5-59 5Z" />
+                <path class="cap-brim" d="M342 115c16 1 25 5 31 11" />
+              </g>
+              <path class="glove" d="M207 264c-17-19-35-16-42-3-6 12 6 28 24 31 18 3 29-8 18-28Z" />
             </g>
             <g class="angle-marks">
-              <path d="M321 249a42 42 0 0 1 17-34" />
-              <path d="M204 431a46 46 0 0 0-29-26" />
+              <path d="M365 160a34 34 0 0 1 18-25" />
+              <path d="M237 378a40 40 0 0 0-31-14" />
             </g>
             <g class="joints" filter="url(#glow)">
-              <circle cx="291" cy="155" r="8" /><circle cx="251" cy="239" r="8" />
-              <circle cx="180" cy="292" r="8" /><circle cx="341" cy="252" r="8" />
-              <circle cx="423" cy="178" r="8" /><circle cx="239" cy="366" r="8" />
-              <circle cx="157" cy="471" r="8" /><circle cx="333" cy="413" r="8" />
-              <circle cx="386" cy="528" r="8" />
+              <circle cx="312" cy="166" r="8" /><circle cx="274" cy="240" r="8" />
+              <circle cx="207" cy="264" r="8" /><circle cx="380" cy="160" r="8" />
+              <circle cx="447" cy="117" r="8" /><circle cx="286" cy="354" r="8" />
+              <circle cx="220" cy="391" r="8" /><circle cx="157" cy="356" r="8" />
+              <circle cx="361" cy="404" r="8" /><circle cx="409" cy="523" r="8" />
             </g>
-            <circle class="head" cx="290" cy="121" r="31" />
+            <g class="baseball pitch-ball" aria-hidden="true">
+              <circle r="14" />
+              <path d="M-5-12C4-6 5 6-5 12M5-12C-4-6-5 6 5 12" />
+            </g>
+            <g class="release-ring" aria-hidden="true">
+              <circle cx="456" cy="111" r="20" />
+              <circle cx="456" cy="111" r="29" />
+            </g>
             <g class="tracking-points" aria-hidden="true">
               <circle cx="64" cy="235" r="2" /><circle cx="470" cy="351" r="2" />
               <circle cx="115" cy="145" r="2" /><circle cx="430" cy="95" r="2" />
             </g>
           </svg>
 
-          <div class="visual-caption"><span>01</span> Kamera tabanlı poz tahmini</div>
+          <div class="visual-caption"><span>01</span> Beyzbol atışı · poz tahmini</div>
         </div>
       </section>
 
@@ -171,17 +191,47 @@
             <div class="comparison-top"><span>Senkronize Karşılaştırma</span><b>87 / 100</b></div>
             <div class="video-pair">
               <div class="video-frame user-frame">
-                <small>SENİN İSKELETİN</small>
-                <div class="mini-pose" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-                <span>Dirsek −12°</span>
+                <small>SENİN VURUŞUN</small>
+                <svg class="mini-baseball-pose" viewBox="0 0 220 210" aria-hidden="true">
+                  <path class="mini-ground" d="M25 188h170" />
+                  <path class="mini-plate" d="m22 177 13-6 13 6-5 11H27Z" />
+                  <g class="mini-player-lines">
+                    <path d="M112 60 108 113 76 151 52 184M108 113l42 42 25 31" />
+                    <path d="M108 68 138 89 166 76M106 70l21 31 39-25" />
+                    <path class="mini-torso" d="m112 60 25 42-29 11-25-35Z" />
+                  </g>
+                  <g class="mini-head"><circle cx="112" cy="42" r="16" /><path d="M97 39c4-16 25-20 32-4-12-3-22-2-32 4Zm31-4 16 4" /></g>
+                  <g class="mini-joints">
+                    <circle cx="108" cy="68" r="4" /><circle cx="138" cy="89" r="4" /><circle cx="166" cy="76" r="4" />
+                    <circle cx="108" cy="113" r="4" /><circle cx="76" cy="151" r="4" /><circle cx="150" cy="155" r="4" />
+                  </g>
+                  <path class="mini-bat" d="M165 76 202 28" />
+                  <g class="mini-ball"><circle cx="31" cy="83" r="7" /><path d="M29 77c5 4 5 8 0 12m4-12c-5 4-5 8 0 12" /></g>
+                </svg>
+                <span>Omuz rotasyonu −12°</span>
               </div>
               <div class="video-frame reference-frame">
-                <small>REFERANS</small>
-                <div class="mini-pose" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-                <span>Hedef açı</span>
+                <small>PROFESYONEL REFERANS</small>
+                <svg class="mini-baseball-pose" viewBox="0 0 220 210" aria-hidden="true">
+                  <path class="mini-ground" d="M25 188h170" />
+                  <path class="mini-plate" d="m22 177 13-6 13 6-5 11H27Z" />
+                  <g class="mini-player-lines">
+                    <path d="M112 60 108 113 70 150 49 184M108 113l47 38 30 35" />
+                    <path d="M108 68 143 82 169 68M106 70l27 25 36-27" />
+                    <path class="mini-torso" d="m112 60 27 39-31 14-27-32Z" />
+                  </g>
+                  <g class="mini-head"><circle cx="112" cy="42" r="16" /><path d="M97 39c4-16 25-20 32-4-12-3-22-2-32 4Zm31-4 16 4" /></g>
+                  <g class="mini-joints">
+                    <circle cx="108" cy="68" r="4" /><circle cx="143" cy="82" r="4" /><circle cx="169" cy="68" r="4" />
+                    <circle cx="108" cy="113" r="4" /><circle cx="70" cy="150" r="4" /><circle cx="155" cy="151" r="4" />
+                  </g>
+                  <path class="mini-bat" d="M168 68 207 24" />
+                  <g class="mini-ball"><circle cx="31" cy="83" r="7" /><path d="M29 77c5 4 5 8 0 12m4-12c-5 4-5 8 0 12" /></g>
+                </svg>
+                <span>Hedef rotasyon</span>
               </div>
             </div>
-            <div class="video-timeline"><i></i><b></b><span>Geç kurma · 00:04</span></div>
+            <div class="video-timeline"><i></i><b></b><span>Temas fazı · 00:04</span></div>
           </div>
         </div>
       </section>
