@@ -271,7 +271,7 @@ h1, h2, h3, p, blockquote { margin-top: 0; }
 .report-list{border-top:1px solid rgba(255,255,255,.17)}
 .report-row{display:grid;grid-template-columns:60px 1fr 150px 150px;gap:28px;align-items:center;min-height:135px;border-bottom:1px solid rgba(255,255,255,.17);transition:background .2s ease}
 .report-row.available:hover{background:rgba(255,255,255,.025)}.report-index{align-self:start;margin-top:25px;color:var(--lime);font-size:.65rem}
-.report-title small{color:rgba(255,255,255,.38);font-size:.62rem;letter-spacing:.14em}.report-title h3{margin:6px 0 0;font-size:1.5rem}.report-title p{margin:0;color:rgba(255,255,255,.5);font-size:.84rem}
+.report-title h3{margin:0;font-size:1.5rem}.report-title p{margin:0;color:rgba(255,255,255,.5);font-size:.84rem}
 .report-formats{display:flex;gap:6px}.report-formats span,.report-formats a{padding:7px 9px;border:1px solid rgba(223,255,86,.3);border-radius:5px;color:var(--lime);font-size:.63rem;font-weight:800}.report-formats a{transition:color .2s ease,background .2s ease}.report-formats a:hover{color:var(--ink);background:var(--lime)}
 .report-download{justify-self:end;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid rgba(223,255,86,.34);border-radius:50%;color:var(--lime);transition:color .2s ease,background .2s ease}.report-download svg{width:21px;fill:none;stroke:currentColor;stroke-width:1.5;transition:transform .2s ease}.report-download:hover{color:var(--ink);background:var(--lime)}.report-download:hover svg{transform:translateY(2px)}
 .report-status{justify-self:end;color:rgba(255,255,255,.28);font-size:.68rem}.pending{opacity:.66}
